@@ -1,12 +1,28 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "author": {
     "name": "Yizhe Sun",
     "email": "syzroy@gmail.com",
     "orcid": "0009-0005-6505-5461"
   },
   "canonical_papers": [
+    {
+      "slug": "gl2-gamma1-unconditional-three-level-density",
+      "title": "Unconditional Harmonic Unitary One-Level Density to (−3, 3) and All-n Bilinear Off-Diagonal Decay for Dyadic-Level Γ₁(q) Cusp Forms via Reduced-Fraction Parseval and the Additive Large Sieve",
+      "field": "Analytic Number Theory & Automorphic Forms",
+      "version": "1.0.0",
+      "date": "2026-12-14",
+      "repo": "https://github.com/syz51/gl2-gamma1-unconditional-three-level-density",
+      "pdf": "https://github.com/syz51/gl2-gamma1-unconditional-three-level-density/blob/main/paper/gl2-gamma1-unconditional-three-level-density.pdf",
+      "concept_doi": "10.5281/zenodo.25174205",
+      "latest_version_doi": "10.5281/zenodo.25174206",
+      "lean_toolchain": "leanprover/lean4:v4.36.0",
+      "kernels": 5,
+      "audit_doc": "https://github.com/syz51/gl2-gamma1-unconditional-three-level-density/blob/main/lean/DEPARTURES.md",
+      "headline_lean": "https://github.com/syz51/gl2-gamma1-unconditional-three-level-density/blob/main/lean/Headline.lean",
+      "palomar_id": null
+    },
     {
       "slug": "rh-zero-hardgap-alternative-hypothesis",
       "title": "Refutation of Rigid Alternative-Hypothesis Zero Lattices and Smooth-Drift Shell Closures Under the Riemann Hypothesis",
